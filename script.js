@@ -106,7 +106,7 @@ const categories = [
   {
     id: "specialty-lubricants",
     name: "Specialty Lubricants",
-    image: "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80",
+    image: "https://images.unsplash.com/photo-1743228746138-c8690a2f7ffa?auto=format&fit=crop&w=900&q=80",
     description: "Tailored solutions for niche operating environments and specialized equipment requirements.",
     uses: ["Special equipment", "Unique operating conditions", "Technical applications"],
     benefits: ["Application fit", "Problem solving", "Technical selection"]
