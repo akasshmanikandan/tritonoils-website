@@ -455,3 +455,21 @@ renderProductDetail();
 setupInteractions();
 updateCartCount();
 scrollToRenderedHash();
+
+
+/* Redesign: scroll reveal + current page marker */
+(function () {
+  var page = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav-links a").forEach(function (a) {
+    if (a.getAttribute("href") === page) a.setAttribute("aria-current", "page");
+  });
+  var items = document.querySelectorAll(".reveal");
+  if (!items.length || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js-ready");
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+  items.forEach(function (el) { io.observe(el); });
+})();
