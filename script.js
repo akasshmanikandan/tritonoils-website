@@ -229,8 +229,8 @@ function categoryCard(category) {
       <h3>${category.name}</h3>
       <p>${category.description}</p>
       <div class="card-actions">
-        <a class="btn btn-ghost" href="products.html#${category.id}">View Products</a>
-        <a class="btn btn-primary" href="contact.html#quote">Enquire Now</a>
+        <a class="btn btn-ghost" href="/products#${category.id}">View Products</a>
+        <a class="btn btn-primary" href="/contact#quote">Enquire Now</a>
       </div>
     </div>
   </article>`;
@@ -240,11 +240,11 @@ function productCard(product) {
   return `<article class="product-card">
     <img src="${product.image}" alt="${product.name}">
     <div class="product-card-body">
-      <h3><a href="product.html?id=${product.id}">${product.name}</a></h3>
+      <h3><a href="/product?id=${product.id}">${product.name}</a></h3>
       <div class="meta"><span class="pill">${product.category}</span><span class="pill">${product.pack}</span></div>
       <p>${product.use}</p>
       <div class="card-actions">
-        <a class="btn btn-ghost" href="contact.html#quote">Request Price</a>
+        <a class="btn btn-ghost" href="/contact#quote">Request Price</a>
         <button class="btn btn-primary" type="button" data-add-product="${product.id}">Add to Enquiry</button>
       </div>
     </div>
@@ -266,7 +266,7 @@ function renderCategories() {
         <p>${category.description}</p>
         <p><strong>Use cases:</strong> ${category.uses.join(", ")}.</p>
         <ul>${category.benefits.map((benefit) => `<li>${benefit}</li>`).join("")}<li>Available in pails, drums, IBC totes, barrels, and bulk supply depending on order requirements</li></ul>
-        <div class="card-actions"><a class="btn btn-primary" href="contact.html#quote">Request Quote</a><a class="btn btn-ghost" href="shop.html">Browse Products</a></div>
+        <div class="card-actions"><a class="btn btn-primary" href="/contact#quote">Request Quote</a><a class="btn btn-ghost" href="/shop">Browse Products</a></div>
       </div>
     </article>`).join("");
   });
@@ -307,7 +307,7 @@ function renderProductDetail() {
       </div>
       <div class="card-actions">
         <button class="btn btn-primary" type="button" data-add-product="${product.id}">Add to Enquiry</button>
-        <a class="btn btn-ghost" href="contact.html#quote">Request Price</a>
+        <a class="btn btn-ghost" href="/contact#quote">Request Price</a>
         <a class="btn btn-ghost" href="https://wa.me/971501915601">WhatsApp Enquiry</a>
       </div>
     </div>`;
@@ -459,9 +459,9 @@ scrollToRenderedHash();
 
 /* Redesign: scroll reveal + current page marker */
 (function () {
-  var page = location.pathname.split("/").pop() || "index.html";
+  var page = "/" + location.pathname.split("/").pop().replace(/\.html$/, "");
   document.querySelectorAll(".nav-links a").forEach(function (a) {
-    if (a.getAttribute("href") === page) a.setAttribute("aria-current", "page");
+    if (a.getAttribute("href") === page || (page === "/index" && a.getAttribute("href") === "/")) a.setAttribute("aria-current", "page");
   });
   var items = document.querySelectorAll(".reveal");
   if (!items.length || !("IntersectionObserver" in window)) return;

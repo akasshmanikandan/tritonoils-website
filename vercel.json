@@ -6,6 +6,9 @@
   ],
   "routes": [
     { "src": "/api/contact", "dest": "/api/contact.ts" },
+    { "src": "/index\\.html", "status": 308, "headers": { "Location": "/" } },
+    { "src": "/(about|contact|faq|industries|insights|product|products|shop|why-triton)\\.html", "status": 308, "headers": { "Location": "/$1" } },
+    { "src": "/(about|contact|faq|industries|insights|product|products|shop|why-triton)/?", "dest": "/$1.html" },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
