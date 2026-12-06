@@ -82,7 +82,7 @@ const categories = [
   {
     id: "rust-preventive-oils",
     name: "Rust Preventive Oils",
-    image: "https://images.unsplash.com/photo-1790655570706-fd0b13a315f1?auto=format&fit=crop&w=900&q=80",
+    image: "https://images.pexels.com/photos/13569640/pexels-photo-13569640.jpeg?auto=compress&cs=tinysrgb&w=1000",
     description: "Protective oils formulated to reduce corrosion and safeguard components during storage and operation.",
     uses: ["Stored components", "Marine spares", "Machined parts"],
     benefits: ["Corrosion protection", "Surface coverage", "Storage reliability"]
