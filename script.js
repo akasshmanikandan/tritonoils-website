@@ -2,7 +2,7 @@ const categories = [
   {
     id: "marine-engine-oils",
     name: "Marine Engine Oils",
-    image: "https://images.unsplash.com/photo-1524522173746-f628baad3644?auto=format&fit=crop&w=900&q=80",
+    image: "images/marine-engine-oils.svg",
     description: "Lubricants formulated for marine diesel engines to support wear protection, cleanliness, and efficient performance.",
     uses: ["Main and auxiliary engines", "Fleet maintenance", "Vessel engine rooms"],
     benefits: ["Wear protection", "Deposit control", "Operational reliability"]
@@ -10,7 +10,7 @@ const categories = [
   {
     id: "cylinder-oils",
     name: "Cylinder Oils",
-    image: "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80",
+    image: "images/cylinder-oils.svg",
     description: "High-performance cylinder lubrication solutions for large marine engines operating under demanding conditions.",
     uses: ["Large marine engines", "Crosshead engine lubrication", "Long voyage operations"],
     benefits: ["Cylinder protection", "Cleanliness support", "Load-bearing performance"]
@@ -18,7 +18,7 @@ const categories = [
   {
     id: "hydraulic-oils",
     name: "Hydraulic Oils",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=80",
+    image: "images/hydraulic-oils.svg",
     description: "Reliable hydraulic fluids designed for marine systems, industrial equipment, and heavy-duty hydraulic applications.",
     uses: ["Hydraulic presses", "Deck machinery", "Heavy equipment"],
     benefits: ["Stable viscosity", "Pump protection", "System cleanliness"]
@@ -26,7 +26,7 @@ const categories = [
   {
     id: "gear-oils",
     name: "Gear Oils",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80",
+    image: "images/gear-oils.svg",
     description: "High-load gear lubrication solutions for marine gearboxes, industrial gear systems, and rotating equipment.",
     uses: ["Gearboxes", "Rotating equipment", "Industrial drives"],
     benefits: ["Load protection", "Reduced wear", "Smooth operation"]
@@ -34,7 +34,7 @@ const categories = [
   {
     id: "compressor-oils",
     name: "Compressor Oils",
-    image: "https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=900&q=80",
+    image: "images/compressor-oils.svg",
     description: "Lubricants engineered for air compressors and industrial compressor systems requiring dependable thermal stability and performance.",
     uses: ["Air compressors", "Plant utilities", "Industrial systems"],
     benefits: ["Thermal stability", "Oxidation resistance", "Clean operation"]
@@ -42,7 +42,7 @@ const categories = [
   {
     id: "turbine-oils",
     name: "Turbine Oils",
-    image: "https://images.unsplash.com/photo-1581092583537-20d51b4b4f1b?auto=format&fit=crop&w=900&q=80",
+    image: "images/turbine-oils.svg",
     description: "High-quality oils developed to support smooth turbine operation and system protection.",
     uses: ["Steam turbines", "Gas turbines", "Power systems"],
     benefits: ["Oxidation control", "Water separation", "Bearing protection"]
@@ -50,7 +50,7 @@ const categories = [
   {
     id: "greases",
     name: "Greases",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80",
+    image: "images/greases.svg",
     description: "Multi-purpose and specialty greases for bearings, joints, marine machinery, and industrial equipment.",
     uses: ["Bearings", "Joints", "Marine machinery"],
     benefits: ["Adhesion", "Load support", "Corrosion resistance"]
@@ -58,7 +58,7 @@ const categories = [
   {
     id: "transmission-fluids",
     name: "Transmission Fluids",
-    image: "https://images.unsplash.com/photo-1599256621730-535171e28e50?auto=format&fit=crop&w=900&q=80",
+    image: "images/transmission-fluids.svg",
     description: "Fluids designed to support smooth power transmission and operational efficiency.",
     uses: ["Fleet transmissions", "Heavy equipment", "Industrial powertrains"],
     benefits: ["Smooth shifting", "Friction control", "Component protection"]
@@ -66,7 +66,7 @@ const categories = [
   {
     id: "heat-transfer-oils",
     name: "Heat Transfer Oils",
-    image: "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=900&q=80",
+    image: "images/heat-transfer-oils.svg",
     description: "Thermal fluid solutions for industrial heat transfer systems.",
     uses: ["Thermal systems", "Process plants", "Heating circuits"],
     benefits: ["Thermal stability", "Heat transfer efficiency", "Long service support"]
@@ -74,7 +74,7 @@ const categories = [
   {
     id: "circulating-oils",
     name: "Circulating Oils",
-    image: "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=80",
+    image: "images/circulating-oils.svg",
     description: "Lubricants suitable for continuous circulation systems in industrial and marine applications.",
     uses: ["Circulating systems", "Bearings", "Industrial machinery"],
     benefits: ["Continuous protection", "System cleanliness", "Oxidation resistance"]
@@ -82,7 +82,7 @@ const categories = [
   {
     id: "rust-preventive-oils",
     name: "Rust Preventive Oils",
-    image: "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80",
+    image: "images/rust-preventive-oils.svg",
     description: "Protective oils formulated to reduce corrosion and safeguard components during storage and operation.",
     uses: ["Stored components", "Marine spares", "Machined parts"],
     benefits: ["Corrosion protection", "Surface coverage", "Storage reliability"]
@@ -90,7 +90,7 @@ const categories = [
   {
     id: "transformer-oils",
     name: "Transformer Oils",
-    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80",
+    image: "images/transformer-oils.svg",
     description: "Insulating and cooling oils for transformer and electrical equipment applications.",
     uses: ["Transformers", "Electrical equipment", "Power distribution"],
     benefits: ["Insulation", "Cooling support", "Electrical stability"]
@@ -98,7 +98,7 @@ const categories = [
   {
     id: "refrigeration-oils",
     name: "Refrigeration Oils",
-    image: "https://images.unsplash.com/photo-1581091870622-1e7e7f289661?auto=format&fit=crop&w=900&q=80",
+    image: "images/refrigeration-oils.svg",
     description: "Lubricants for refrigeration and cooling systems requiring stability and system compatibility.",
     uses: ["Refrigeration systems", "Cooling plants", "Compressors"],
     benefits: ["System compatibility", "Low-temperature support", "Stable operation"]
@@ -106,7 +106,7 @@ const categories = [
   {
     id: "specialty-lubricants",
     name: "Specialty Lubricants",
-    image: "https://images.unsplash.com/photo-1581091012184-7f9f23f49d6d?auto=format&fit=crop&w=900&q=80",
+    image: "images/specialty-lubricants.svg",
     description: "Tailored solutions for niche operating environments and specialized equipment requirements.",
     uses: ["Special equipment", "Unique operating conditions", "Technical applications"],
     benefits: ["Application fit", "Problem solving", "Technical selection"]
@@ -114,7 +114,7 @@ const categories = [
   {
     id: "industrial-lubricants",
     name: "Industrial Lubricants",
-    image: "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=80",
+    image: "images/industrial-lubricants.svg",
     description: "A broader category covering general industrial oil solutions across sectors.",
     uses: ["Factories", "Construction", "Engineering operations"],
     benefits: ["Broad coverage", "Maintenance support", "Procurement simplicity"]
@@ -126,7 +126,7 @@ const products = [
     id: "marine-engine-oil-15w40",
     name: "Triton Marine Engine Oil 15W-40",
     category: "Marine Engine Oils",
-    image: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=900&q=80",
+    image: "images/marine-engine-oils.svg",
     pack: "20L pail, 210L drum, IBC tote",
     use: "Marine diesel engines, auxiliary engines, fleet maintenance",
     summary: "A dependable marine engine oil designed to support engine cleanliness, wear protection, and operational reliability.",
@@ -137,7 +137,7 @@ const products = [
     id: "hydraulic-oil-aw-68",
     name: "Triton Hydraulic Oil AW 68",
     category: "Hydraulic Oils",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=80",
+    image: "images/hydraulic-oils.svg",
     pack: "20L pail, 210L drum, bulk",
     use: "Marine hydraulics, industrial machines, heavy equipment",
     summary: "Anti-wear hydraulic oil for systems requiring consistent response, pump protection, and viscosity stability.",
@@ -148,7 +148,7 @@ const products = [
     id: "industrial-gear-oil-220",
     name: "Triton Industrial Gear Oil 220",
     category: "Gear Oils",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80",
+    image: "images/gear-oils.svg",
     pack: "20L pail, 210L drum",
     use: "Gearboxes, industrial drives, rotating equipment",
     summary: "High-load gear oil for industrial and marine gear systems requiring reliable film strength and component protection.",
@@ -159,7 +159,7 @@ const products = [
     id: "compressor-oil-iso-vg-46",
     name: "Triton Compressor Oil ISO VG 46",
     category: "Compressor Oils",
-    image: "https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=900&q=80",
+    image: "images/compressor-oils.svg",
     pack: "20L pail, 210L drum",
     use: "Air compressors and industrial compressor systems",
     summary: "Compressor lubricant engineered for thermal stability and dependable operation in plant utility systems.",
@@ -170,7 +170,7 @@ const products = [
     id: "multi-purpose-grease-ep2",
     name: "Triton Multi-Purpose Grease EP2",
     category: "Greases",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80",
+    image: "images/greases.svg",
     pack: "Bucket, pail, drum",
     use: "Bearings, joints, marine machinery, industrial equipment",
     summary: "Multi-purpose EP grease for demanding bearing and joint lubrication across marine and heavy-duty uses.",
@@ -181,7 +181,7 @@ const products = [
     id: "cylinder-oil",
     name: "Triton Cylinder Oil",
     category: "Cylinder Oils",
-    image: "https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80",
+    image: "images/cylinder-oils.svg",
     pack: "210L drum, IBC tote, bulk",
     use: "Large marine engine cylinder lubrication",
     summary: "Cylinder lubrication solution for large marine engines working under demanding vessel operating conditions.",
@@ -192,7 +192,7 @@ const products = [
     id: "turbine-oil-46",
     name: "Triton Turbine Oil 46",
     category: "Turbine Oils",
-    image: "https://images.unsplash.com/photo-1581092583537-20d51b4b4f1b?auto=format&fit=crop&w=900&q=80",
+    image: "images/turbine-oils.svg",
     pack: "20L pail, 210L drum, IBC tote",
     use: "Turbines, power systems, bearing circulation",
     summary: "Turbine oil developed for smooth operation, oxidation control, and reliable system protection.",
@@ -203,7 +203,7 @@ const products = [
     id: "rust-preventive-oil",
     name: "Triton Rust Preventive Oil",
     category: "Rust Preventive Oils",
-    image: "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80",
+    image: "images/rust-preventive-oils.svg",
     pack: "20L pail, 210L drum",
     use: "Corrosion protection for components, spares, and stored equipment",
     summary: "Protective oil formulated to help reduce corrosion risk during storage, transit, and operational standby.",
