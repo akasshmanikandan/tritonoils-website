@@ -473,3 +473,24 @@ scrollToRenderedHash();
   }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
   items.forEach(function (el) { io.observe(el); });
 })();
+
+/* Vercel Web Analytics (static HTML integration matching @vercel/analytics) */
+(function () {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  if (!window.va) {
+    window.va = function () {
+      (window.vaq = window.vaq || []).push(arguments);
+    };
+  }
+  var isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+  var src = isLocal
+    ? "https://va.vercel-scripts.com/v1/script.debug.js"
+    : "/_vercel/insights/script.js";
+  if (document.head.querySelector('script[src*="' + src + '"]')) return;
+  var s = document.createElement("script");
+  s.defer = true;
+  s.src = src;
+  s.dataset.sdkn = "@vercel/analytics";
+  s.dataset.sdkv = "2.0.1";
+  document.head.appendChild(s);
+})();
